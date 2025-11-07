@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bitcoin Address Generator</title>
+    <script src="https://cdn.jsdelivr.net/npm/bitcoinjs-lib-browser@5.1.7/bitcoinjs.min.js"  type="application/javascript"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/buffer/6.0.3/buffer.min.js"></script>
+</head>
+<body>
+<script>
+    const Buffer = window.Buffer;
+    const privateKey = 'ac2e30c45b367727051116af88dc6ea6d0fb6d75625657ed1ba5b46bf98e7d1f';
+    const keyPair = bitcoinjs.ECPair.fromPrivateKey(Buffer.from(privateKey, 'hex'));
+    const { address } = bitcoinjs.payments.p2pkh({ pubkey: keyPair.publicKey });
+    console.log(address);
+</script>
+</body>
+</html>

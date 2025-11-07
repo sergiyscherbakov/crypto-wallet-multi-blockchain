@@ -1,0 +1,55 @@
+Додати в HTML
+<script src="https://cdn.jsdelivr.net/npm/bitcoinjs-lib-browser@5.1.7/bitcoinjs.min.js"
+        type="application/javascript"></script>
+
+Перевірка
+We sent 0.00015917 bitcoins to address
+tb1q00dkr92dyljwp4e547ukg25449a3598e4h407s
+
+https://live.blockcypher.com/btc-testnet/tx/275ef59694307b0429f1de99d2d3d338c540801e1a12407e079af309f63b3696/
+
+
+https://www.blockcypher.com/
+E84n+3Lxc(
+
+Bitcoin tesnet Explorer
+https://live.blockcypher.com/btc-testnet/address/mvpW7fMSi1nbZhJJDySNS2PUau8ppnu4kY/
+
+На сайті вибираємо POST 
+https://reqbin.com/post-online
+та без кавичек випишимо 
+https://api.blockcypher.com/v1/btc/test3/addrs?bech32=true
+Натискаємо Send
+
+tb1q00dkr92dyljwp4e547ukg25449a3598e4h407s
+
+p2wpkh
+
+
+або з p2kh
+mvpW7fMSi1nbZhJJDySNS2PUau8ppnu4kY
+
+Домашнє завдання
+Створити аккаунт https://www.blockcypher.com/ , створити собі гаманець через ендпоінт https://www.blockcypher.com/dev/#generate-address-endpoint
+
+ерез будь-який Bitcoin Testnet Faucet отримати тестові Bitcoin (достатньо для кількох тестових транзакцій)[1] [2] [3].
+
+1)https://coinfaucet.eu/en/btc-testnet/
+2) https://bitcoinfaucet.uo1.net/
+3)https://tbtc.bitaps.com/
+4)https://faucet.triangleplatform.com/bitcoin/testnet
+Інтегрувати протокол Bitcoin у ваш гаманець за прикладом протоколу Ethereum. Додати в нього можливість відображати адресу та баланс поточного аккаунту Bitcoin, приватна адреса якого записана в коді.
+
+
+Доказом виконання ДЗ є відео, на якому видно як при переключенні в інтерфейсі на протокол BTC у вас змінюється адреса аккаунта на bitcoin-адресу і виводиться реальний(тестовий) bitcoin-баланс цієї адреси.
+
+
+https://live.blockcypher.com/btc-testnet/tx/9e0b92801c50ce9328509ad678344ec40cd5db3ceb8716cbf83db60444ce30f6/
+
+
+Account: tb1qkxud84yh27tajjgqu33g6jt88mahfdlrn0r8sr
+
+приват
+f48f77bdef956edab931df8b884a189280c33360f765c0646ca0fba357db0972
+
+
